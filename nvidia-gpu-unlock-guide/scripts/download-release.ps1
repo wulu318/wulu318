@@ -55,7 +55,7 @@ function Get-PinnedFile {
 }
 
 New-Item -ItemType Directory -Force -Path $Destination | Out-Null
-Get-PinnedFile -Name "SHA256SUMS.2.2.1" -Sha256 "3aa96f932867246db34514f9fa5e9701c8d15208d7dfdd4d6b1e7ae53a759205"
+Get-PinnedFile -Name "SHA256SUMS.2.2.1" -Sha256 "3aa96f932867246db34514f9fa5e9701c8d15208d7dfdd4d6b1e7ae53a459205"
 Copy-Item -LiteralPath (Join-Path $Destination "SHA256SUMS.2.2.1") -Destination $hashFile -Force
 
 foreach ($asset in $assets) {
